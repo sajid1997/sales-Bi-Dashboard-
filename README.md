@@ -1,32 +1,33 @@
 # Sales and Bike Sales Dashboard Files
 
-This repository contains Power BI report files, Excel workbooks, and screenshots for sales-related dashboard work.
+This repository contains Power BI reports, Excel workbooks, and dashboard screenshots.
 
-## Files
+## Project Files
 
 | File | Description |
 |---|---|
-| `saless.pbix` | Power BI report file |
-| `bike_processed.pbix` | Bike sales Power BI report file |
+| `saless.pbix` | Sales Power BI report |
+| `bike_processed.pbix` | Bike sales Power BI report |
 | `Sales Tbl.xlsx` | Excel workbook |
 | `Tables.xlsx` | Excel workbook |
-| `Screenshot 2026-01-30 152851.png` | Dashboard screenshot |
-| `Screenshot 2026-02-07 180854.png` | Dashboard screenshot |
 
-## How to View
+## Dashboard Previews
 
-1. Download or clone this repository.
-2. Open the relevant `.pbix` file in Microsoft Power BI Desktop.
-3. Review the report pages and interactive elements.
-4. Use the screenshots as visual previews.
+![Sales dashboard preview](./Screenshot%202026-01-30%20152851.png)
+
+![Bike Sales dashboard preview](./Screenshot%202026-02-07%20180854.png)
+
+## Open the Reports
+
+Open the relevant `.pbix` file in Microsoft Power BI Desktop. Use the Excel workbooks to inspect the associated source data.
 
 ## Tools
 
 - Microsoft Power BI Desktop
 - Microsoft Excel
 
-## Project Notes
+## Notes
 
-The repository contains both sales and bike-sales report files. The exact dataset fields, business questions, measures, and findings should be documented after checking each report. The bike-sales report and workbook also appear in the separate [Bike Sales repository](https://github.com/sajid1997/Bike_Sales).
+The bike-sales report, workbook, and screenshot are also maintained in the dedicated [Bike Sales repository](https://github.com/sajid1997/Bike_Sales). The duplicate copies are retained here as part of this combined dashboard collection. Add verified dataset details, measures, and findings after reviewing each report.
 
 **Author:** Sajid Karim
